@@ -5,8 +5,7 @@
 ---
 
 ### 🔥 About Me
-- 📖 Currently working on my undergraduate thesis
-- 🎓 I'm studying **Computer Engineering & Informatics**
+- 🎓 **Informatics and Computer Engineering Graduate**
 - 🌍 Passionate about **Web & Mobile Development**
 - 🤖 Interested in **Artificial Intelligence & Machine Learning**
 - 🎮 Exploring **Game Development & Virtual Environments**
