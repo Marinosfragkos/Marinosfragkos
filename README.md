@@ -5,7 +5,7 @@
 ---
 
 ### 🔥 About Me
-- 🎓 **Informatics and Computer Engineering Graduate**
+- 🎓 **Informatics and Computer Engineering Graduate (Integrated Master's Degree), specializing in Software Engineering.**
 - 🌍 Passionate about **Web & Mobile Development**
 - 🤖 Interested in **Artificial Intelligence & Machine Learning**
 - 🎮 Exploring **Game Development & Virtual Environments**
