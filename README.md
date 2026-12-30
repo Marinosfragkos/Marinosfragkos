@@ -1,6 +1,6 @@
 ### Hi there! 👋 I'm Marinos  
 
-💻 **Computer Engineering Student | Web Developer | Game Enthusiast**  
+💻 **Computer Engineer | Web Developer | Game Enthusiast**  
 
 ---
 
